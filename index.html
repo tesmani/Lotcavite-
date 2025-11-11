@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>House And Lot Cavite — Find & Invest</title>
+  <meta name="description" content="House And Lot Cavite — Real estate sales and rentals. Find houses, apartments, and investment properties in Cavite. Contact us to tour properties or get a valuation." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #ffffff; /* white */
+      --accent: #dcedff; /* very light blue */
+      --primary: #4aa3ff; /* light blue */
+      --muted: #6b7280;
+      --card-shadow: 0 6px 18px rgba(10, 25, 47, 0.06);
+      --glass: rgba(255,255,255,0.6);
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg) 0%, #f7fbff 100%);color:#0b1220;line-height:1.45}
+    a{color:inherit;text-decoration:none}
+    header{padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--primary),#8bd1ff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;box-shadow:var(--card-shadow)}
+    .brand h1{font-size:16px;margin:0}
+    .brand p{font-size:12px;margin:0;color:var(--muted)}
+    nav{display:flex;gap:12px;align-items:center}
+    .btn{background:var(--primary);color:white;padding:10px 14px;border-radius:8px;font-weight:600;border:none;cursor:pointer}
+    .ghost{padding:8px 12px;border-radius:8px;border:1px solid rgba(11,18,32,0.06)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr;gap:24px;padding:32px 24px;align-items:center}
+    .hero-inner{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:24px}
+    .hero-card{background:linear-gradient(180deg,var(--accent),#f4fbff);border-radius:14px;padding:24px;box-shadow:var(--card-shadow);display:flex;flex-direction:column;gap:18px}
+    .hero-title{font-size:26px;margin:0 0 6px 0}
+    .hero-sub{color:var(--muted);margin:0}
+    .search-row{display:flex;gap:10px;flex-wrap:wrap}
+    .search-field{flex:1;min-width:180px;padding:12px;border-radius:10px;border:1px solid rgba(11,18,32,0.06);background:white}
+    .search-action{display:flex;gap:8px}
+
+    /* Grid */
+    .container{max-width:1120px;margin:0 auto;padding:20px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;border-radius:12px;overflow:hidden;box-shadow:var(--card-shadow);display:flex;flex-direction:column}
+    .card img{width:100%;height:180px;object-fit:cover}
+    .card-body{padding:12px;display:flex;flex-direction:column;gap:8px}
+    .price{font-weight:700;color:var(--primary)}
+    .meta{font-size:13px;color:var(--muted)}
+    .card-cta{margin-top:auto;display:flex;gap:8px}
+
+    /* sections */
+    .section{padding:36px 0}
+    .section h2{margin:0 0 12px 0}
+    .features{display:flex;gap:12px;flex-wrap:wrap}
+    .feature{background:var(--accent);padding:14px;border-radius:10px;flex:1;min-width:180px}
+
+    /* testimonials */
+    .test-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .testimonial{background:white;padding:14px;border-radius:10px;box-shadow:var(--card-shadow)}
+
+    footer{padding:24px;background:transparent;border-top:1px solid rgba(11,18,32,0.04)}
+
+    /* floating whatsapp */
+    .whatsapp{position:fixed;right:18px;bottom:18px;background:linear-gradient(135deg,var(--primary),#1e90ff);color:white;border-radius:999px;padding:12px 14px;display:flex;gap:10px;align-items:center;box-shadow:0 12px 30px rgba(34,92,230,0.18);z-index:60}
+
+    /* modal */
+    .modal-backdrop{position:fixed;inset:0;background:rgba(2,6,23,0.5);display:none;align-items:center;justify-content:center;padding:20px;z-index:80}
+    .modal{background:white;border-radius:12px;padding:18px;width:100%;max-width:520px;box-shadow:var(--card-shadow)}
+    .form-row{display:flex;gap:8px}
+    .input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(11,18,32,0.06)}
+
+    /* responsive */
+    @media (min-width:700px){
+      .hero{padding:48px}
+      .hero-inner{grid-template-columns:1fr 420px;align-items:start}
+      .hero-title{font-size:36px}
+      .grid{grid-template-columns:repeat(3,1fr)}
+    }
+    @media (max-width:699px){
+      .grid{grid-template-columns:repeat(1,1fr)}
+      .test-grid{grid-template-columns:repeat(1,1fr)}
+      nav{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">H</div>
+      <div>
+        <h1 class="text-4xl md:text-5xl font-bold text-[#1d3d6f] leading-tight">Find Your Ideal Home in Cavite</h1>
+        <p>Trusted Cavite real estate — Sales & Rentals</p>
+      </div>
+    </div>
+    <nav>
+      <a class="ghost" href="#properties">Properties</a>
+      <a class="ghost" href="#about">About</a>
+      <a class="ghost" href="#testimonials">Testimonials</a>
+      <a class="btn" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-card">
+          <div>
+            <h2 class="hero-title">Find your next home or investment in Cavite</h2>
+            <p class="hero-sub">Welcome to Real Estate Investment! Our mission is to help you secure the right property with confidence and clarity. Whether you’re buying your first home or investing for the future, we guide you every step of the way with transparency and care. Let’s turn your real estate goals into real results — reach out today to get started.</p>
+          </div>
+
+          <div class="search-row" style="margin-top:6px">
+            <input id="q-location" class="search-field" placeholder="City, barangay, or landmark" />
+            <select id="q-type" class="search-field" style="max-width:160px">
+              <option value="">Any type</option>
+              <option>House & Lot</option>
+              <option>Apartment</option>
+              <option>Commercial</option>
+            </select>
+            <select id="q-trans" class="search-field" style="max-width:140px">
+              <option value="">Rent or Buy</option>
+              <option>For Sale</option>
+              <option>For Rent</option>
+            </select>
+            <div class="search-action">
+              <button class="btn" id="searchBtn">Search</button>
+              <button class="ghost" id="quickContact">Quick Contact</button>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:6px">
+            <div class="feature" style="max-width:220px">
+              <strong>Why choose us</strong>
+              <div style="font-size:13px;color:var(--muted);margin-top:6px">Local expertise • Fast response • Negotiation support</div>
+            </div>
+            <div class="feature" style="max-width:220px">
+              <strong>Secure deals</strong>
+              <div style="font-size:13px;color:var(--muted);margin-top:6px">Transparent fees • Paperwork assistance</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA card beside hero on wide screens -->
+        <aside class="hero-card" style="min-width:300px">
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <img src="https://images.unsplash.com/photo-1560185008-5f8320460d7b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="agent" style="width:100%;height:180px;object-fit:cover;border-radius:8px" />
+            <div>
+              <h3 style="margin:0">House And Lot Cavite</h3>
+              <p style="margin:0;color:var(--muted);font-size:13px">Sales & Rentals across Cavite</p>
+            </div>
+            <div style="display:flex;gap:8px;margin-top:6px">
+              <a class="btn" href="#properties">View Listings</a>
+              <button class="ghost" id="whatsBtn">Message</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="properties" class="section container">
+      <h2>Featured Properties</h2>
+      <p style="color:var(--muted);margin-top:6px">Hand-picked homes and investment properties in Cavite — updated frequently.</p>
+
+      <div class="grid" style="margin-top:18px">
+        <!-- Sample cards: replace images and data -->
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="property 1" />
+          <div class="card-body">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <div class="price">₱6,800,000</div>
+                <div class="meta">4-bed • 3-bath • 240 sqm</div>
+              </div>
+              <div class="meta">Bacoor, Cavite</div>
+            </div>
+            <p style="margin:6px 0 0 0;color:var(--muted);font-size:14px">Spacious family house near schools and transport.</p>
+            <div class="card-cta">
+              <button class="btn" onclick="openContact('Property: 4-bed Bacoor ₱6.8M')">Request Viewing</button>
+              <button class="ghost" onclick="shareProperty('4-bed Bacoor')">Share</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1599423300746-b62533397364?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="property 2" />
+          <div class="card-body">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <div class="price">₱3,200 / month</div>
+                <div class="meta">2-bed • 1-bath • Furnished</div>
+              </div>
+              <div class="meta">Imus, Cavite</div>
+            </div>
+            <p style="margin:6px 0 0 0;color:var(--muted);font-size:14px">Modern apartment close to work hubs.</p>
+            <div class="card-cta">
+              <button class="btn" onclick="openContact('Apartment: 2-bed Imus ₱3.2k/mo')">Inquire</button>
+              <button class="ghost" onclick="shareProperty('2-bed Imus')">Share</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="property 3" />
+          <div class="card-body">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <div class="price">₱12,500,000</div>
+                <div class="meta">Lot • 480 sqm</div>
+              </div>
+              <div class="meta">Silang, Cavite</div>
+            </div>
+            <p style="margin:6px 0 0 0;color:var(--muted);font-size:14px">Large lot ideal for subdivision or development.</p>
+            <div class="card-cta">
+              <button class="btn" onclick="openContact('Lot: Silang ₱12.5M')">Request Details</button>
+              <button class="ghost" onclick="shareProperty('Lot Silang')">Share</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div style="text-align:center;margin-top:18px">
+        <a class="ghost" href="#more">View more listings</a>
+      </div>
+    </section>
+
+    <section id="about" class="section" style="background:linear-gradient(180deg,transparent, #f8fdff)">
+      <div class="container">
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <h2>About House And Lot Cavite</h2>
+          <p style="color:var(--muted);max-width:780px">We help buyers, sellers, and renters connect with the right properties in Cavite. From first-time homebuyers to seasoned investors, our goal is simple: make real estate easy, transparent, and rewarding.</p>
+
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <div style="flex:1;min-width:200px">
+              <strong>Services</strong>
+              <ul style="padding-left:18px;color:var(--muted)">
+                <li>Property listings & showings</li>
+                <li>Valuation & negotiation</li>
+                <li>Paperwork & transfer support</li>
+              </ul>
+            </div>
+            <div style="flex:1;min-width:200px">
+              <strong>Contact</strong>
+              <p style="color:var(--muted);margin:6px 0">Phone / WhatsApp: <span id="wa-placeholder">(add number)</span></p>
+              <p style="color:var(--muted);margin:0">Facebook: <a href="https://www.facebook.com/share/1Lm8uJNQuM/" target="_blank">Agent's Facebook</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section container">
+      <h2>What clients say</h2>
+      <div class="test-grid" style="margin-top:12px">
+        <div class="testimonial">
+          <strong>Maricar R.</strong>
+          <p style="margin:8px 0 0 0;color:var(--muted)">Helped me find the perfect house near my kids' school. Fast and professional.</p>
+        </div>
+        <div class="testimonial">
+          <strong>Enzo M.</strong>
+          <p style="margin:8px 0 0 0;color:var(--muted)">Great negotiation support — got a better deal than expected.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <h2>Contact & Book a Viewing</h2>
+      <p style="color:var(--muted);margin-top:6px">Ready to take the next step? Send a message and we'll contact you within 24 hours.</p>
+
+      <form id="contactForm" style="margin-top:12px;display:grid;gap:8px;max-width:720px">
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <input class="input" name="name" placeholder="Your full name" required />
+          <input class="input" name="phone" placeholder="Phone or WhatsApp" required />
+        </div>
+        <input class="input" name="subject" placeholder="Subject (e.g. Viewing request)" />
+        <textarea class="input" name="message" rows="4" placeholder="Message / preferred viewing times"></textarea>
+        <div style="display:flex;gap:8px">
+          <button type="submit" class="btn">Send Message</button>
+          <button type="button" class="ghost" id="clearForm">Clear</button>
+        </div>
+        <div id="contactFeedback" style="color:var(--muted);font-size:13px"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+      <div>
+        <strong>House And Lot Cavite</strong>
+        <div style="color:var(--muted);font-size:13px">© <span id="year"></span> All rights reserved.</div>
+      </div>
+      <div style="display:flex;gap:12px;align-items:center">
+        <a class="ghost" href="#privacy">Privacy</a>
+        <a class="ghost" href="#terms">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp / Messaging floating -->
+  <div class="whatsapp" id="whatsappBtn" role="button" aria-label="Chat on WhatsApp">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M21 12.25C21 17.11 16.97 21 12 21c-0.98 0-1.94-0.18-2.82-0.53L3 21l1.59-5.87C3.65 13.87 3 13.03 3 12.25 3 7.39 7.03 3.5 12 3.5S21 7.39 21 12.25z" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M8.2 14.4c1.1.6 2.4.95 3.8.95 4.4 0 7.9-3.75 7.9-8.37 0-4.61-3.5-8.37-7.9-8.37S4.6 2.37 4.6 7c0 1 .2 2 .6 2.87" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+    <div style="font-weight:700">Message</div>
+  </div>
+
+  <!-- Modal for quick contact -->
+  <div class="modal-backdrop" id="modal">
+    <div class="modal" role="dialog" aria-modal="true">
+      <h3 style="margin:0 0 10px 0">Quick Contact</h3>
+      <form id="modalForm" style="display:grid;gap:8px">
+        <input class="input" name="mname" placeholder="Your name" required />
+        <input class="input" name="mphone" placeholder="Phone or WhatsApp" required />
+        <input class="input" name="msubject" placeholder="Subject" />
+        <textarea class="input" name="mmsg" rows="4" placeholder="Message"></textarea>
+        <div style="display:flex;gap:8px;justify-content:flex-end">
+          <button type="button" class="ghost" id="modalClose">Cancel</button>
+          <button type="submit" class="btn">Send</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // Basic interactivity: form handling + whatsapp link builder
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Customize these placeholders: replace with agent's actual WhatsApp number (international format, no +)
+    const WHATSAPP_NUMBER = ''; // e.g. '639171234567'
+    const FACEBOOK_URL = 'https://www.facebook.com/share/1Lm8uJNQuM/';
+
+    function openWhatsApp(prefill){
+      const msg = encodeURIComponent(prefill || 'Hi! I\'m interested in properties.');
+      if(!WHATSAPP_NUMBER){
+        alert('WhatsApp number not set yet. Add it in the source to enable direct messaging.');
+        return;
+      }
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
+      window.open(url, '_blank');
+    }
+
+    // Floating button
+    document.getElementById('whatsappBtn').addEventListener('click', ()=> openWhatsApp());
+    document.getElementById('whatsBtn').addEventListener('click', ()=> openWhatsApp('Hello! I saw your listing on House And Lot Cavite.'));
+
+    // Modal handling
+    const modal = document.getElementById('modal');
+    document.getElementById('quickContact').addEventListener('click', ()=> { modal.style.display='flex'; });
+    document.getElementById('modalClose').addEventListener('click', ()=> { modal.style.display='none'; });
+    modal.addEventListener('click', (e)=> { if(e.target===modal) modal.style.display='none'; });
+
+    // Contact form demo behaviour: this only simulates sending. Hook to backend or email provider.
+    const contactForm = document.getElementById('contactForm');
+    contactForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      const fd = new FormData(contactForm);
+      const data = Object.fromEntries(fd.entries());
+      // Best practice: replace this with your server or a serverless function (Netlify, Vercel, Supabase function)
+      console.log('Contact form submit', data);
+      document.getElementById('contactFeedback').textContent = 'Thanks — we received your message. We will contact you shortly.';
+      contactForm.reset();
+    });
+
+    // Modal form send (demo)
+    document.getElementById('modalForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const fd = new FormData(e.target);
+      const d = Object.fromEntries(fd.entries());
+      console.log('Modal contact', d);
+      alert('Message sent — we will contact you soon.');
+      modal.style.display='none';
+      e.target.reset();
+    });
+
+    // Open contact prefill from property CTA
+    function openContact(subject){
+      modal.style.display='flex';
+      const sf = document.querySelector('#modalForm [name="msubject"]');
+      if(sf) sf.value = subject;
+    }
+    window.openContact = openContact; // expose for onclick in cards
+
+    // Share property (uses native share or copy link fallback)
+    function shareProperty(title){
+      const shareData = {title: 'House And Lot Cavite', text: `Check this property: ${title}`, url: location.href};
+      if(navigator.share){
+        navigator.share(shareData).catch(()=>{});
+      }else{
+        navigator.clipboard.writeText(`${shareData.text} - ${shareData.url}`).then(()=> alert('Property link copied to clipboard'));
+      }
+    }
+    window.shareProperty = shareProperty;
+
+    // Simple search handler (client-side filter demo)
+    document.getElementById('searchBtn').addEventListener('click', ()=>{
+      const loc = document.getElementById('q-location').value.trim().toLowerCase();
+      // For a static demo we just open the properties section and highlight it
+      document.getElementById('properties').scrollIntoView({behavior:'smooth'});
+      // TODO: wire to API that returns matching results
+    });
+
+    // Clear form
+    document.getElementById('clearForm').addEventListener('click', ()=> document.getElementById('contactForm').reset());
+
+    // Accessibility: close modal on Esc
+    document.addEventListener('keydown', (e)=>{ if(e.key==='Escape') modal.style.display='none'; });
+
+    // Display placeholder for WA number in About
+    document.getElementById('wa-placeholder').textContent = WHATSAPP_NUMBER ? (WHATSAPP_NUMBER) : '(add number)';
+
+  </script>
+
+  <!--
+    INSTRUCTIONS
+    - Replace WHATSAPP_NUMBER in the script with the agent's WhatsApp number in international format (no + or dashes), e.g. '639171234567'.
+    - Replace sample images with actual property images (search/host on your server or CDN).
+    - Hook contact form to a backend endpoint or email provider (Netlify Forms, Formspree, Zapier, or your own server).
+    - To change colors: update --primary and --accent in :root.
+    - This is a single-file starter. For production, split CSS/JS files, add meta tags for SEO, and integrate analytics + server-side form handling.
+  -->
+</body>
+</html>
